@@ -1,0 +1,8 @@
+## Interface: 20505
+## Title: WarlockHelper
+## Version: 2.5 Slider BG Test
+## SavedVariables: WarlockHelperDB
+
+Config.lua
+WarlockHelper.lua
+UI.lua
